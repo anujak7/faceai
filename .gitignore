@@ -1,0 +1,29 @@
+# Large Remote GPU Archives
+A100_BUNDLE.tar.gz
+A100_DELIVER.tar
+A100_DELIVER_READY.tar.gz
+DELIVER.tar.gz
+*.part*
+
+# User/Environment files
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.gitattributes
+
+# Large Data Folders (massive)
+TRANING_Data/
+FORALLDATA/
+pipeline/
+
+# Logs
+*.log
+training.log
+training_optimized.log
+
+# Temporary Scripts
+counts.json
+final_comprehensive_counts.json
+data_counts_report.txt
+bundle_list.txt
