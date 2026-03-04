@@ -1,0 +1,1268 @@
+file_path,disease_class,age_group,gender
+/root/FORALLDATA/SEGMENTED_DATA_ROI/1. Eczema 1677/0_41_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/2. Melanoma 15.75k/ISIC_7124766_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/3. Atopic Dermatitis - 1.25k/6_114_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/3. Atopic Dermatitis - 1.25k/6_238_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0053501_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0053601_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0053771_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0053913_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0054723_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0057090_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0057504_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0057989_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0058069_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0058419_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0058689_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0059106_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0059426_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0060392_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0062496_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0064832_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0066363_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0068570_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0068746_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0069206_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0069575_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/4. Basal Cell Carcinoma (BCC) 3323/ISIC_0072117_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0055447_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0055627_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0058101_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0060856_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0064883_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0065135_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0067496_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0068953_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0069057_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0070073_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0072070_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/6. Benign Keratosis-like Lesions (BKL) 2624/ISIC_0072456_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne/Acne_269_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/07RosaceaFulFAce_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/07RosaceaK02161_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/07RosaceaK02162_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/07RosaceaOK082806_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/07rosaceaTreated091806OK_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-closed-comedo-10_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-cystic-112_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-cystic-117_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-cystic-121_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-cystic-142_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-cystic-84_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-13_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-16_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-19_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-21_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-22_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-excoriated-2_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-infantile-12_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-infantile-14_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-infantile-5_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-infantile-6_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-open-comedo-10_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-open-comedo-35_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-open-comedo-6_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/acne-pustular-56_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/hidradenitis-suppurativa-105_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/hidradenitis-suppurativa-18_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/hidradenitis-suppurativa-7_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/perioral-dermatitis-122_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/perioral-dermatitis-123_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/perioral-dermatitis-137_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/perioral-dermatitis-138_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/perioral-dermatitis-51_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-101_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-104_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-113_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-114_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-115_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-116_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-117_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-14_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-24_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-25_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-26_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-38_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-39_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-43_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-47_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-52_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-54_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-59_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-63_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-72_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-75_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-80_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-94_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-95_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-96_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-97_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-98_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-nose-12_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-nose-38_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-nose-66_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne and Rosacea Photos/rosacea-steroid-1_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_103_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_107_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_112_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_115_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_118_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_120_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_121_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_130_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_140_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_141_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_145_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_148_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_150_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_152_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_154_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_156_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_157_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_158_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_160_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_163_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_164_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_166_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_167_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_16_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_174_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_178_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_179_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_180_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_183_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_192_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_193_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_195_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_198_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_1_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_203_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_204_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_213_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_214_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_218_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_21_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_221_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_222_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_223_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_226_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_229_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_231_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_234_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_235_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_244_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_246_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_251_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_252_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_253_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_257_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_258_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_260_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_261_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_266_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_267_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_268_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_270_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_272_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_285_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_288_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_28_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_296_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_303_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_304_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_309_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_315_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_318_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_319_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_331_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_332_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_336_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_337_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_340_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_342_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_350_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_358_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_360_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_361_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_367_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_371_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_372_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_373_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_378_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_379_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_37_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_381_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_383_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_387_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_389_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_390_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_392_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_39_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_402_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_404_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_405_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_410_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_411_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_412_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_416_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_424_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_428_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_42_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_446_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_447_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_448_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_451_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_452_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_453_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_459_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_45_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_460_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_461_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_46_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_471_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_473_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_476_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_478_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_47_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_482_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_483_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_489_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_48_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_492_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_49_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_508_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_509_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_50_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_510_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_512_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_513_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_517_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_521_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_522_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_524_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_527_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_528_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_529_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_52_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_530_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_531_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_55_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_68_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne0_1024/levle0_92_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_104_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_107_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_108_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_109_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_110_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_114_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_121_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_123_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_129_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_133_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_136_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_138_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_140_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_160_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_162_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_169_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_175_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_181_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_186_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_187_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_193_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_195_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_197_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_205_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_208_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_210_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_212_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_216_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_217_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_218_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_226_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_227_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_232_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_233_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_240_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_242_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_248_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_250_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_257_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_258_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_259_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_260_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_261_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_262_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_263_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_264_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_265_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_266_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_269_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_271_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_273_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_276_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_279_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_299_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_308_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_309_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_313_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_317_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_320_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_321_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_323_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_327_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_32_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_330_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_332_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_334_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_335_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_336_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_337_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_33_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_345_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_346_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_347_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_351_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_356_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_357_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_359_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_365_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_366_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_372_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_375_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_376_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_378_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_380_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_382_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_386_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_389_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_391_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_411_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_413_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_421_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_426_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_427_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_430_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_433_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_437_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_43_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_440_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_444_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_445_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_449_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_454_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_455_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_456_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_458_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_461_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_464_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_46_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_471_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_475_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_476_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_47_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_480_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_481_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_482_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_489_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_493_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_495_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_498_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_499_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_500_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_502_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_506_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_507_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_509_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_510_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_511_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_512_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_514_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_518_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_521_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_523_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_524_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_527_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_528_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_529_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_52_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_533_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_536_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_540_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_542_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_543_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_547_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_548_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_549_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_550_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_551_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_554_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_556_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_557_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_559_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_55_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_561_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_562_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_563_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_564_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_565_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_576_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_577_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_580_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_581_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_58_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_591_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_595_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_598_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_599_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_59_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_601_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_605_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_609_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_616_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_621_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_622_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_623_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_624_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_628_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_632_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_634_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_63_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_67_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne1_1024/levle1_95_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_105_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_107_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_112_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_114_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_115_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_119_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_120_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_121_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_134_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_137_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_142_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_144_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_146_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_148_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_149_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_154_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_160_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_162_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_163_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_164_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_170_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_180_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_182_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_41_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_43_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_54_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_58_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_59_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_60_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_62_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_65_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_66_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_71_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_72_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_79_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_84_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_88_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_94_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_95_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne2_1024/levle2_98_roi.jpg,Acne,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne3_1024/levle3_111_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne3_1024/levle3_112_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne3_1024/levle3_113_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/acne3_1024/levle3_114_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne_Vulgaris/102_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne_Vulgaris/55_roi.jpg,Acne,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne_Vulgaris/59_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne_Vulgaris/75_roi.jpg,Acne,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Acne_Vulgaris/78_roi.jpg,Acne,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-41_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-15_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-16_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-28_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-2_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-56_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-68_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-6_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/arsenical-keratoses-2_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-9_roi.jpg,Hyperpigmentation,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-30_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-40_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-43_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-57_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-39_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-nevus-syndrome-2_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-14_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-26_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-2_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-62_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-77_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-78_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-7_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-89_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-90_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/follicular-mucinosis-4_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/lymphoma-1_roi.jpg,Hyperpigmentation,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-nose-3_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic_solar_Damage(Pigmentation)/221_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Actinic_solar_Damage(Pigmentation)/227_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/421_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/422_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/426_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/439_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/441_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/443_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Allergic_Contact_Dermatitis/448_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopic0110051_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopic0110052_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05Atopic020203_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05Atopic1006_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05Atopic12060420_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopicDerm040405ok1_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05AtopicFaceBaby1_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopicFeet0801052_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05AtopicFeet1q_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopicInfection67-GP3_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05atopicInfection671-GP3_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05HyperlinearCreases_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05keratosisPilaris0508061_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05keratosisPilaris050806_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/05keratosisPilaris080706_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/11IMG009_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/13IMG008_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/13IMG011_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/13IMG012_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/14IMG012_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/14IMG015_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/15IMG001_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/16IMG005_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/1IMG002_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/1IMG004_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/1IMG013_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/26-0004_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/3Eczema3-021_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/3Eczema3-022_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/3Eczema3-023_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/4th1IMG008_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/5IMG007_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/5T-0004_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/5T-0005_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/5T-0006_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/6IMG018_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/7IMG007_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/8IMG001_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/8IMG008_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/AtopicIMG011-GP3_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/AtopicIMG012-GP3_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/AtopicIMG013-GP3_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/IchthosisIMG001-GP3_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/IchthosisIMG006-GP3_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/IchthosisIMG018-GP3_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Atopic Dermatitis Photos/IchthosisIMG023-GP3_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00000_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00001_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00002_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00003_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00004_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00005_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00006_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00007_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00008_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00009_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00010_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00011_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00012_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00013_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00014_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00015_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00016_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00017_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00018_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00019_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00020_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00021_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00022_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00023_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00024_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00025_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00026_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00027_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00028_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00029_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00030_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00032_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00033_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00034_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00035_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00036_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00037_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00038_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00039_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00040_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00041_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00042_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00043_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00044_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00045_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00046_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00047_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00048_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00049_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00050_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00051_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00052_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00053_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00054_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00055_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00056_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00057_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00058_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00059_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00060_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00061_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00062_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00063_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00064_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00065_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00066_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00067_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00068_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00069_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00070_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00071_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00072_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00073_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00074_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00075_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00076_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00077_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00078_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00079_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00080_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00081_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00082_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00083_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00084_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00085_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00086_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00087_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00089_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00090_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00091_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00092_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00093_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00094_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00095_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00096_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00097_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00098_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00099_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00100_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00101_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00102_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00103_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00104_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00105_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00106_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00107_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00108_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00109_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00111_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00112_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00113_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00114_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00115_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00116_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00117_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00118_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00119_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00120_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00121_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00122_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00123_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00124_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00125_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00126_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00127_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00128_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00129_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00130_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00131_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00132_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00133_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00134_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00135_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00136_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00137_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00138_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00140_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00141_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00142_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00143_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00144_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00145_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00146_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00147_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00148_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00149_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00151_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00152_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00153_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00154_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00155_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00156_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00157_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00158_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00159_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00160_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00161_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00162_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00163_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00165_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00166_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00167_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00168_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00169_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00170_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00171_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00172_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00173_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00174_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00175_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00176_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00177_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00178_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00179_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00180_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00181_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00182_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00183_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00184_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00185_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00186_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00187_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00188_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00189_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00190_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00191_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00192_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00193_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00194_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00195_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00196_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00197_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00198_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00199_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00200_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00201_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00202_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00203_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00204_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00205_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00206_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00207_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00208_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00209_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00210_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00211_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00212_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00213_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00214_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00215_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00216_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00217_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00218_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00219_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00220_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00221_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00222_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00223_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00224_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00225_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00226_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00227_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00228_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00229_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00230_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00231_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00232_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00233_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00235_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00236_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00237_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00238_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00239_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00240_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00241_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00242_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00243_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00244_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00245_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00246_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00247_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00248_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00249_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00250_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00251_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00252_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00253_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00254_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00255_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00256_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00257_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00258_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00259_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00260_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00261_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00263_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00264_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00265_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00266_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00267_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00268_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00269_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00270_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00271_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00272_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00273_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00274_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00275_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00276_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00277_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00278_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00279_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00280_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00281_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00282_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00283_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00284_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00285_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00286_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00287_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00288_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00289_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00290_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00291_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00292_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00294_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00295_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00296_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00297_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00298_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00299_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00300_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00301_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00302_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00303_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00304_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00305_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00306_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00307_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00308_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00309_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00310_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00312_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00313_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00315_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00317_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00318_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00319_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00320_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00321_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00322_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00323_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00324_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00325_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00326_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00327_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00328_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00329_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00330_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00331_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00332_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00333_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00334_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00335_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00336_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00337_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00338_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00339_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00340_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00341_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00342_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00343_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00344_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00345_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00346_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00347_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00348_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00349_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00350_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00351_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00352_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00353_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00354_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00355_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00356_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00357_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00358_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00359_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00360_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00361_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00362_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00363_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00364_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00365_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00366_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00367_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00368_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00369_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00370_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00371_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00372_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00373_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00374_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00375_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00376_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00377_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00378_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00379_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00380_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00381_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00382_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00383_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00384_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00386_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00387_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00388_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00389_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00390_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00391_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00392_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00393_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00395_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00396_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00397_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00398_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00399_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00400_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00401_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00402_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00403_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00404_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00405_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00406_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00407_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00408_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00409_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00410_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00411_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00412_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00413_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00414_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00415_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00416_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00417_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00418_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00419_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00420_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00421_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00422_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00423_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00424_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00425_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00426_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00427_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00428_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00429_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00430_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00431_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00432_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00433_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00435_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00436_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00437_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00438_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00439_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00440_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00441_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00442_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00443_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00444_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00445_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00446_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00447_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00448_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00449_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00450_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00451_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00452_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00453_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00454_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00455_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00456_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00457_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00458_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00459_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00460_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00461_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00462_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00463_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00464_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00465_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00466_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00467_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00468_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00469_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00470_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00471_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00472_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00473_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00474_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00475_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00476_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00477_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00478_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00479_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00480_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00481_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00482_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00483_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00484_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00486_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00487_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00488_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00489_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00490_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00491_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00492_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00493_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00494_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00495_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00496_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00497_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00498_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00499_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00500_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00501_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00502_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00503_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00504_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00505_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00506_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00507_roi.jpg,Normal Skin,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00508_roi.jpg,Normal Skin,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00510_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00511_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00512_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00513_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00514_roi.jpg,Normal Skin,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00515_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/celeba_hq_256/00516_roi.jpg,Normal Skin,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema/1981_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema/1982_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema/1991_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema/1992_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema/1993_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/04acidBurn89-GP3_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/chapped-fissured-feet-28_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/chapped-fissured-feet-29_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/Dyshidrosis-41_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-acute-22_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-fingertips-91_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-foot-31_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-hand-124_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-hand-145_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-hand-150_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-hand-179_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-nummular-106_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-nummular-176_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-nummular-180_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-nummular-190_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-subacute-101_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-subacute-29_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/eczema-subacute-95_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/factitial-dermatitis-8_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/heels-dry-cracked-4_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/keratolysis-exfoliativa-20_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/keratolysis-exfoliativa-26_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/lichen-simplex-chronicus-167_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/lichen-simplex-chronicus-89_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/neurotic-excoriations-28_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/neurotic-excoriations-55_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/notalgia-paraesthetica-3_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/pompholyx-2_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/pompholyx-33_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczema Photos/pompholyx-3_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczemaa/042810HB_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczemaa/eczema22_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczemaa/eczema23_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczemaa/eczema25._roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Eczemaa/eczema7_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.1012eaa46c852ceda93822874a70b1e3_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.29eab58340a76fff9990ef7b15b890aa_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.4629fcf41cff7f2ad9ff42b56ee6db6b_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.61e3c4a2ce7ea460e07692ade5fbffcc_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.b5422391124135447c27791ee58eca7f_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.e48f5f4084a202156da5854652a40318_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek11_jpg.rf.f14f234e156795d3e8263cccfc9dc352_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek20_jpg.rf.31043a2df49de1694394b0be7d81d8ff_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek20_jpg.rf.6739a7e95cb2df0de49fdd0a2b847c01_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek20_jpg.rf.a56c1b174f365b16ef1a8bd655cf5482_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek20_jpg.rf.c66646dd08819c949b55465f5c73b3d1_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek26_JPG.rf.251213b69043f3db7652683daeeeb7bf_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek26_JPG.rf.f5b3c942f59ff6e46242e783b72d4b41_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek62_png.rf.711a67d327dfe2209789f67349b7605f_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek66_JPG.rf.6f02a31b092acff7483519ef1765642a_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek71_jpg.rf.c9695ac095c15969421e6cc3246abdda_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek75_jpg.rf.8674fe2c7e937baaac0d07c9c185f9d8_roi.jpg,Eczema/Dermatitis,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek75_jpg.rf.c29a668f7981f7e7650b58d9a455411d_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/eksim/ek89_jpg.rf.8066b55086a1bea7a209bf918562d1da_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Factitial_Dermatitis/2244_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Factitial_Dermatitis/2251_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Factitial_Dermatitis/2255_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Factitial_Dermatitis/2260_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Infantile_Atopic_Dermatitis/2977_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Infantile_Atopic_Dermatitis/2985_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Infantile_Atopic_Dermatitis/2987_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Keratosis/Keratosis_249_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Keratosis/Keratosis_90_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Lentigo_Maligna_Melanoma/3375_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/albinism-2_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/argyria-2_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/erythema-ab-igne-24_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/erythema-ab-igne-6_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/freckles-1_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/lentigo-adults-6_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-14_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-19_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-27_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-28_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-41_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-4_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-5_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-8_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/melasma-9_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/phototoxic-reactions-113_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/phototoxic-reactions-45_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/phototoxic-reactions-4_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/phototoxic-reactions-59_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/phototoxic-reactions-89_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/piebaldism-6_roi.jpg,Hyperpigmentation,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/polymorphous-light-eruption-11_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/porphyrias-6_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/porphyrias-7_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/porphyrias-8_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sun-damaged-skin-23_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sun-damaged-skin-29_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sun-damaged-skin-40_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sun-damaged-skin-4_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sun-damaged-skin-5_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/sunburn-6_roi.jpg,Hyperpigmentation,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/vitiligo-13_roi.jpg,Hyperpigmentation,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Light Diseases and Disorders of Pigmentation/vitiligo-9_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/atypical-nevi-dermoscopy-64_roi.jpg,Hyperpigmentation,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/atypical-nevi-trunk-3_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/congenital-nevus-30_roi.jpg,Hyperpigmentation,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/halo-nevus-25_roi.jpg,Hyperpigmentation,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/malignant-melanoma-169_roi.jpg,Hyperpigmentation,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/malignant-melanoma-84_roi.jpg,Hyperpigmentation,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/melanocytic-nevi-1_roi.jpg,Hyperpigmentation,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melanoma Skin Cancer Nevi and Moles/nevus-spilus-33_roi.jpg,Hyperpigmentation,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melasma/3859_roi.jpg,Melasma,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melasma/3863_roi.jpg,Melasma,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Melasma/3865_roi.jpg,Melasma,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Milia/3901_roi.jpg,Dark Spots,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Milia/3935_roi.jpg,Dark Spots,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa16_jpg.rf.087629f53fbd53441dfc7eb8cd10f161_roi.jpg,Fungal Infection,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa17_jpg.rf.a2e05e83ed6b6a298741794cbb18f2df_roi.jpg,Fungal Infection,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa18_jpg.rf.b803c51beb8a0062bda7c01b105e2b52_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa68_jpg.rf.09bec199f388ee2dd085b2ffcc83d90a_roi.jpg,Fungal Infection,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa77_jpg.rf.4978688d2dbdb1ae958a71c1561163b3_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/panu/pa77_jpg.rf.fc7c17c01e74216909d9bd0d59b417c6_roi.jpg,Fungal Infection,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Perioral_Dermatitis/4696_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-117_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-131_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-159_roi.jpg,Eczema/Dermatitis,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-160_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-170_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-183_roi.jpg,Eczema/Dermatitis,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-18_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-25_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-31_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-36_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-98_roi.jpg,Eczema/Dermatitis,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-9_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/contact-airborne-1_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/cosmetic-fragrance-allergy-1_roi.jpg,Eczema/Dermatitis,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/cosmetic-fragrance-allergy-3_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Poison Ivy Photos and other Contact Dermatitis/natural-rubber-latex-allergy-1_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/5222_roi.jpg,Rosacea,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/5233_roi.jpg,Rosacea,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/5254_roi.jpg,Rosacea,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro10_jpg.rf.9e11755612c4f1094d91d7650c09d53b_roi.jpg,Rosacea,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro59_jpg.rf.b83a7a3e39b891e986abe92cc242982c_roi.jpg,Rosacea,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro67_jpg.rf.2f57a411eccc2c5f9151db787f17f5dc_roi.jpg,Rosacea,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro67_jpg.rf.a5c1feb0f342ade14983c903f2b60aae_roi.jpg,Rosacea,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.003c2742e7e3c528d79a52f327133ce8_roi.jpg,Rosacea,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.281ed72c50cd0cd4c89f9f5427cec78d_roi.jpg,Rosacea,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.6298eb69bcefaf5f508994ef2729f7b8_roi.jpg,Rosacea,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.76d92624c5766e2d169389fce5ac6a15_roi.jpg,Rosacea,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.c6d23ad985667391a2e9e59ade9e511b_roi.jpg,Rosacea,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro6_jpg.rf.f9736fc0ef0cd2666d9f74328bb328c8_roi.jpg,Rosacea,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro75_jpg.rf.cb2b70a8063818b021d985405dbde62c_roi.jpg,Rosacea,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro76_jpg.rf.73361bc2b22a0f043472a9e2edb33daa_roi.jpg,Rosacea,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro76_jpg.rf.97b6555264858b886968c52bbf0ac1ee_roi.jpg,Rosacea,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro76_jpg.rf.a11d0a10c71b45bcba9bbd0e68691d29_roi.jpg,Rosacea,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro76_jpg.rf.d02e49362ea0571233fde70f85d14bbe_roi.jpg,Rosacea,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro86_jpg.rf.118bd3179f0cb0514fef8af217189f03_roi.jpg,Rosacea,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro87_jpg.rf.233df6a376d4fb13050df8f98347ac1c_roi.jpg,Rosacea,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/ro88_jpg.rf.31e7177f02fa7324fb18b8bd53ac04a7_roi.jpg,Rosacea,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/Rosa108_jpg.rf.ab42666d8f006f433675e953828b733d_roi.jpg,Rosacea,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/Rosa109_jpg.rf.324f9ddb81044d576058ac6231401ab5_roi.jpg,Rosacea,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/Rosa123_jpg.rf.390d07e0194d348d73b4636d25e60ed2_roi.jpg,Rosacea,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Rosacea/Rosa96_jpg.rf.ffd0bf0675c6190c19a5e3e89a51fc62_roi.jpg,Rosacea,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Seborrheic_Dermatitis/5503_roi.jpg,Eczema/Dermatitis,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Seborrheic_Dermatitis/5506_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5901_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5912_roi.jpg,Eczema/Dermatitis,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5914_roi.jpg,Eczema/Dermatitis,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5916_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5917_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5922_roi.jpg,Eczema/Dermatitis,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5927_roi.jpg,Eczema/Dermatitis,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5928_roi.jpg,Eczema/Dermatitis,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Steroid_Use_abusemisuse_Dermatitis/5931_roi.jpg,Eczema/Dermatitis,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/13candidaTongue0123061_roi.jpg,Fungal Infection,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/13tineaVersicolor041706_roi.jpg,Fungal Infection,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/candida-penis-22_roi.jpg,Fungal Infection,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/candida-penis-31_roi.jpg,Fungal Infection,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/candidiasis-diaper-11_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/intertrigo-82_roi.jpg,Fungal Infection,3,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-body-141_roi.jpg,Fungal Infection,4,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-body-191_roi.jpg,Fungal Infection,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-face-11_roi.jpg,Fungal Infection,0,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-face-37_roi.jpg,Fungal Infection,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-face-50_roi.jpg,Fungal Infection,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-face-64_roi.jpg,Fungal Infection,0,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-foot-plantar-47_roi.jpg,Fungal Infection,3,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-incognito-17_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-incognito-43_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-111_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-151_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-166_roi.jpg,Fungal Infection,1,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-171_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-175_roi.jpg,Fungal Infection,2,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-189_roi.jpg,Fungal Infection,5,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-9_roi.jpg,Fungal Infection,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6176_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6188_roi.jpg,Fungal Infection,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6189_roi.jpg,Fungal Infection,5,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6190_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6198_roi.jpg,Fungal Infection,4,1
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6199_roi.jpg,Fungal Infection,1,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6209_roi.jpg,Fungal Infection,2,0
+/root/FORALLDATA/SEGMENTED_DATA_ROI/Tinea_Faciale/6211_roi.jpg,Fungal Infection,1,0
