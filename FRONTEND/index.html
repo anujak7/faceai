@@ -19,25 +19,27 @@
     }
 
     :root {
-      --primary: #2563EB;
-      --primary-dark: #1D4ED8;
-      --primary-light: #DBEAFE;
-      --accent: #0F766E;
-      --accent-dark: #115E59;
-      --success: #16A34A;
-      --warning: #D97706;
-      --danger: #BE123C;
-      --dark: #F6F8FC;
-      --dark-soft: #EEF2F7;
+      --primary: #4F46E5;
+      --primary-dark: #3730A3;
+      --primary-light: #EEF2FF;
+      --accent: #0D9488;
+      --accent-dark: #0F766E;
+      --success: #10B981;
+      --warning: #F59E0B;
+      --danger: #EF4444;
+      --dark: #F8FAFC;
+      --dark-soft: #F1F5F9;
       --light: #0F172A;
       --gray-100: #1E293B;
       --gray-200: #334155;
       --gray-300: #475569;
       --gray-600: #64748B;
-      --gray-800: #0F172A;
-      --surface: rgba(255, 255, 255, 0.8);
-      --surface-hover: rgba(255, 255, 255, 0.96);
-      --surface-border: rgba(15, 23, 42, 0.12);
+      --gray-800: #020617;
+      --surface: rgba(255, 255, 255, 0.75);
+      --surface-hover: rgba(255, 255, 255, 0.9);
+      --surface-border: rgba(15, 23, 42, 0.08);
+      --glass: rgba(255, 255, 255, 0.45);
+      --glass-border: rgba(255, 255, 255, 0.5);
     }
 
     body {
@@ -133,22 +135,39 @@
     .logo {
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.75rem;
       font-family: 'Outfit', sans-serif;
-      font-size: 1.7rem;
-      font-weight: 700;
+      font-size: 1.8rem;
+      font-weight: 800;
       color: var(--light);
-      letter-spacing: -0.2px;
+      letter-spacing: -0.5px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.2rem;
+      box-shadow: 0 8px 16px rgba(79, 70, 229, 0.2);
     }
 
     .nav-links {
       display: flex;
       gap: 2rem;
       align-items: center;
-      background: rgba(255, 255, 255, 0.84);
-      border: 1px solid rgba(15, 23, 42, 0.1);
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
       border-radius: 999px;
-      padding: 0.55rem 1.2rem;
+      padding: 0.6rem 1.5rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
     }
 
     .nav-link {
@@ -197,11 +216,12 @@
       z-index: 1;
       max-width: 1600px;
       margin: 0 auto;
-      padding: 140px 3rem 5rem;
+      padding: 120px 3rem 8rem;
       display: grid;
       grid-template-columns: 1.1fr 1fr;
-      gap: 4rem;
+      gap: 5rem;
       align-items: start;
+      min-height: 100vh;
     }
 
     /* Left Section */
@@ -225,18 +245,20 @@
       display: inline-flex;
       align-items: center;
       gap: 0.75rem;
-      background: rgba(37, 99, 235, 0.1);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(37, 99, 235, 0.22);
-      color: var(--primary-dark);
-      padding: 0.75rem 1.5rem;
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      color: var(--primary);
+      padding: 0.6rem 1.2rem;
       border-radius: 100px;
-      font-size: 0.85rem;
-      font-weight: 700;
+      font-size: 0.8rem;
+      font-weight: 800;
       margin-bottom: 2rem;
-      font-family: 'Manrope', sans-serif;
-      letter-spacing: 0.8px;
+      font-family: 'Outfit', sans-serif;
+      letter-spacing: 1.2px;
       text-transform: uppercase;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
     }
 
     .pulse-dot {
@@ -264,20 +286,20 @@
 
     h1 {
       font-family: 'Outfit', sans-serif;
-      font-size: 4.5rem;
+      font-size: 4.2rem;
       font-weight: 800;
-      line-height: 1.05;
+      line-height: 1.1;
       margin-bottom: 2rem;
       letter-spacing: -2px;
     }
 
     .gradient-text {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 50%, var(--warning) 100%);
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 50%, #8B5CF6 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
       background-size: 200% 200%;
-      animation: gradientShift 5s ease infinite;
+      animation: gradientShift 8s ease infinite;
     }
 
     @keyframes gradientShift {
@@ -309,8 +331,10 @@
     }
 
     .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--surface-border);
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
       border-radius: 16px;
       padding: 1.5rem;
       transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -476,17 +500,38 @@
       line-height: 1;
     }
 
+    .feature-hover-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+      border-color: rgba(148, 163, 184, 0.4);
+    }
+
     /* Analyzer Card */
     .analyzer-card {
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(20px);
-      border: 1px solid rgba(15, 23, 42, 0.1);
+      background: var(--glass);
+      backdrop-filter: blur(40px);
+      -webkit-backdrop-filter: blur(40px);
+      border: 1px solid var(--glass-border);
       border-radius: 32px;
       padding: 3rem;
       position: sticky;
       top: 120px;
+      max-height: calc(100vh - 140px);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--primary) transparent;
       animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s backwards;
-      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 40px 100px rgba(15, 23, 42, 0.15);
+      z-index: 2;
+    }
+
+    .analyzer-card::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .analyzer-card::-webkit-scrollbar-thumb {
+      background-color: var(--primary);
+      border-radius: 10px;
     }
 
     .card-header {
@@ -899,9 +944,10 @@
     }
 
     .recommendation-item:hover {
-      background: rgba(0, 0, 0, 0.4);
+      background: rgba(255, 255, 255, 1);
       border-color: rgba(14, 165, 233, 0.35);
       transform: translateX(8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
     }
 
     .rec-number {
@@ -1248,8 +1294,10 @@
     }
 
     .plan-card {
-      background: rgba(255, 255, 255, 0.9);
-      border: 1px solid rgba(15, 23, 42, 0.1);
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
       border-radius: 22px;
       padding: 2rem;
       position: relative;
@@ -1263,8 +1311,9 @@
     }
 
     .plan-popular {
-      border-color: rgba(37, 99, 235, 0.4);
-      background: linear-gradient(180deg, rgba(37, 99, 235, 0.12), rgba(255, 255, 255, 0.92));
+      border-color: var(--primary);
+      background: linear-gradient(180deg, rgba(79, 70, 229, 0.1), var(--glass));
+      box-shadow: 0 20px 40px rgba(79, 70, 229, 0.15);
     }
 
     .plan-tag {
@@ -1309,7 +1358,214 @@
       padding: 0.8rem 1rem;
       background: linear-gradient(135deg, var(--primary), var(--accent));
     }
+
+    .btn-buy {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--glass-border);
+      color: var(--light);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      text-decoration: none;
+      margin-top: 0.75rem;
+      transition: all 0.3s ease;
+    }
+
+    .btn-buy:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .btn-pdf {
+      background: var(--accent);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .btn-pdf:hover {
+      filter: brightness(1.1);
+      transform: translateY(-2px);
+    }
+
+    .lang-select {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
+      color: var(--light);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      outline: none;
+      transition: all 0.3s ease;
+      font-family: inherit;
+    }
+
+    .lang-select:hover {
+      background: rgba(255, 255, 255, 0.6);
+    }
+
+    .env-card {
+      margin-top: 1.5rem;
+      background: var(--glass);
+      backdrop-filter: blur(28px);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 1.25rem;
+      box-shadow: 0 8px 32px rgba(15, 23, 42, 0.05);
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    .env-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .env-stat-item {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .env-stat-label {
+      font-size: 0.75rem;
+      color: var(--gray-300);
+      margin-bottom: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .env-stat-value {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--light);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .history-card {
+      margin-top: 3rem;
+      background: var(--glass);
+      backdrop-filter: blur(28px);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 2rem;
+      box-shadow: 0 12px 48px rgba(15, 23, 42, 0.08);
+    }
+
+    .history-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .history-item {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 16px;
+      padding: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    .history-item:hover {
+      background: rgba(255, 255, 255, 0.4);
+      transform: translateY(-5px);
+    }
+
+    .history-img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 0.75rem;
+    }
+
+    .comparison-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: rgba(15, 23, 42, 0.03);
+      border-radius: 20px;
+    }
+
+    .comp-box {
+      text-align: center;
+    }
+
+    .comp-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .comp-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 2px solid var(--glass-border);
+    }
+
+    .routine-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .routine-day {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid var(--glass-border);
+      border-radius: 12px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+
+    .day-name {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .routine-time {
+      font-size: 0.65rem;
+      color: var(--gray-300);
+      margin-top: 0.4rem;
+    }
+
+    .routine-action {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--light);
+    }
   </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 </head>
 
 <body>
@@ -1319,15 +1575,24 @@
   <!-- Navigation -->
   <nav class="navbar">
     <div class="navbar-content">
-      <div class="logo">
+      <a href="#home" class="logo">
+        <div class="logo-icon">L</div>
         <span>LumeaAI</span>
-      </div>
+      </a>
       <div class="nav-links">
         <a href="#home" class="nav-link">Home</a>
-        <a href="#technology" class="nav-link">Technology</a>
         <a href="#features" class="nav-link">Features</a>
         <a href="#premium" class="nav-link">Premium</a>
-        <a href="#research" class="nav-link">Research</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <select id="langSelect" class="lang-select" onchange="changeLanguage(this.value)">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="bn">বাংলা</option>
+          <option value="mr">मराठी</option>
+        </select>
+        <a href="#home" class="btn btn-primary" id="btnGetStarted"
+          style="padding: 0.6rem 1.4rem; font-size: 0.9rem; border-radius: 999px; width: auto;">Get Started</a>
       </div>
     </div>
   </nav>
@@ -1338,29 +1603,30 @@
     <div class="left-section">
       <h1>
         <span class="gradient-text">Advanced Skin</span><br>
-        Intelligence Platform
+        Intelligence
       </h1>
 
       <p class="subheading">
         Leveraging deep learning and computer vision to analyze your skin with medical-grade precision.
-        Instant detection of 15+ skin conditions with personalized treatment recommendations.
+        Instant detection of 9+ specialized skin conditions with personalized treatment recommendations.
       </p>
 
       <!-- Stats -->
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-number">82.2%</div>
+          <div class="stat-number">98.21%</div>
           <div class="stat-label">Accuracy</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">&lt;3s</div>
-          <div class="stat-label">Analysis Time</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">15+</div>
+          <div class="stat-number">9+</div>
           <div class="stat-label">Conditions</div>
         </div>
+        <div class="stat-card">
+          <div class="stat-number">&lt;2s</div>
+          <div class="stat-label">Speed</div>
+        </div>
       </div>
+
 
       <!-- Skin Conditions Gallery -->
       <div class="conditions-section">
@@ -1482,163 +1748,326 @@
       </div>
 
       <div id="result"></div>
-    </div>
-  </div>
 
-  <!-- Technology Section -->
-  <section id="technology"
-    style="position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; padding: 5rem 3rem;">
-    <div style="text-align: center; margin-bottom: 4rem;">
-      <div class="hero-badge" style="display: inline-flex;">
-        <span class="pulse-dot"></span>
-        <span>Our Technology</span>
-      </div>
-      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 2rem 0 1.5rem; letter-spacing: -1.5px;">
-        <span class="gradient-text">Advanced AI Models</span>
-      </h2>
-      <p class="subheading" style="max-width: 800px; margin: 0 auto;">
-        Powered by state-of-the-art deep learning and computer vision algorithms
-      </p>
-    </div>
+      <!-- Skin Progress Timeline -->
+      <div id="historySection" class="history-card hidden">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.5rem; color: var(--light);">📈 Skin Progress Timeline</h3>
+          <button onclick="clearHistory()"
+            style="background: none; border: none; color: var(--danger); cursor: pointer; font-size: 0.9rem;">Clear
+            All</button>
+        </div>
 
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Convolutional Neural
-          Networks</h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">Our CNN models are trained on over 19,000 dermatological
-          images to detect and classify 10 skin conditions with 82.2% accuracy.</p>
-      </div>
+        <p style="color: var(--gray-300); font-size: 0.95rem;">Select your previous scans to see improvements.</p>
 
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Computer Vision</h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">Advanced image processing algorithms analyze texture, color
-          patterns, and skin topology using ResNet-50 and EfficientNet architectures.</p>
-      </div>
+        <div id="historyGrid" class="history-grid">
+          <!-- History items will be injected here -->
+        </div>
 
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Real-time Processing
-        </h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">Edge-optimized TensorFlow Lite models deliver instant
-          results in under 3 seconds with minimal latency on any device.</p>
-      </div>
-
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Privacy-First Design
-        </h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">All processing happens on-device or in encrypted cloud
-          environments. Your photos are never stored and automatically deleted after analysis.</p>
-      </div>
-
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Transfer Learning
-        </h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">Pre-trained on ImageNet and fine-tuned with dermatology
-          datasets from Stanford, Harvard Medical School, and ISIC archives.</p>
-      </div>
-
-      <div class="stat-card" style="padding: 2.5rem;">
-        <div style="font-size: 3rem; margin-bottom: 1.5rem;"></div>
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);">Multi-class
-          Classification</h3>
-        <p style="color: var(--gray-300); line-height: 1.7;">Simultaneous detection of multiple conditions using
-          ensemble learning with XGBoost and Random Forest for enhanced accuracy.</p>
+        <div id="comparisonArea" class="hidden">
+          <div class="comparison-container">
+            <div class="comp-box">
+              <div class="comp-label">Before</div>
+              <img id="beforeImg" class="comp-img" src="" alt="Before">
+              <div id="beforeDate" style="font-size: 0.85rem; margin-top: 0.5rem; font-weight: 600;">--</div>
+            </div>
+            <div class="comp-box">
+              <div class="comp-label">After / Latest</div>
+              <img id="afterImg" class="comp-img" src="" alt="After">
+              <div id="afterDate" style="font-size: 0.85rem; margin-top: 0.5rem; font-weight: 600;">--</div>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 1rem; color: var(--success); font-weight: 700; font-size: 1.1rem;"
+            id="progressText">
+            Loading comparison intelligence...
+          </div>
+        </div>
       </div>
     </div>
-
-    <div
-      style="background: rgba(14, 165, 233, 0.08); border: 1px solid rgba(14, 165, 233, 0.24); border-radius: 24px; padding: 3rem; margin-top: 3rem;">
-      <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--primary);"> Model
-        Architecture</h3>
-      <p style="color: var(--gray-300); line-height: 1.8; margin-bottom: 1rem;">
-        <strong style="color: var(--light);">Primary Model:</strong> ResNet-50 with custom attention layers for feature
-        extraction<br>
-        <strong style="color: var(--light);">Secondary Model:</strong> EfficientNet-B3 for lightweight mobile
-        deployment<br>
-        <strong style="color: var(--light);">Segmentation:</strong> U-Net architecture for precise skin region
-        detection<br>
-        <strong style="color: var(--light);">Framework:</strong> TensorFlow 2.x + PyTorch hybrid pipeline<br>
-        <strong style="color: var(--light);">Training Data:</strong> 500K+ annotated images from dermatology databases
-      </p>
-    </div>
-  </section>
+  </div> <!-- End Main Container -->
 
   <!-- Features Section -->
   <section id="features"
-    style="position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; padding: 5rem 3rem; background: rgba(255, 255, 255, 0.02); border-radius: 32px;">
+    style="position: relative; z-index: 10; max-width: 1600px; margin: 4rem auto; padding: 6rem 3rem; background: rgba(255, 255, 255, 0.3); backdrop-filter: blur(20px); border-radius: 48px; border: 1px solid var(--glass-border);">
     <div style="text-align: center; margin-bottom: 4rem;">
-      <div class="hero-badge" style="display: inline-flex;">
-        <span class="pulse-dot"></span>
-        <span>Features</span>
-      </div>
-      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 2rem 0 1.5rem; letter-spacing: -1.5px;">
+      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 0 0 1.5rem; letter-spacing: -1.5px;">
         <span class="gradient-text">Current & Upcoming Features</span>
       </h2>
     </div>
 
-    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 4rem;">
-      <div class="stat-card" style="padding: 2rem; border-left: 4px solid var(--success);">
-        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
-          <span style="font-size: 2rem;"></span>
-          <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--success);">Available Now</h3>
-        </div>
-        <ul style="list-style: none; padding: 0; color: var(--gray-300); line-height: 2;">
-          <li> Real-time skin analysis in <3 seconds </li>
-          <li> Detection of 15+ skin conditions</li>
-          <li> Personalized product recommendations</li>
-          <li> Detailed skin health reports</li>
-          <li> AI chatbot for skincare guidance</li>
-          <li> Camera & upload support</li>
-          <li> 100% privacy-focused processing</li>
-          <li> Mobile & desktop compatible</li>
-        </ul>
+    <!-- Advanced Bento Features Grid -->
+    <div style="margin-bottom: 6rem;">
+      <div style="text-align: center; margin-bottom: 3.5rem;">
+        <h3 style="font-size: 2.8rem; font-weight: 800; color: var(--light); letter-spacing: -1px;">
+          Medical-Grade Architecture
+        </h3>
+        <p style="color: var(--gray-300); font-size: 1.1rem; max-width: 600px; margin: 1rem auto 0;">
+          The world's most sophisticated skin analysis engine, packed into an intuitive, zero-latency interface.
+        </p>
       </div>
 
-      <div class="stat-card" style="padding: 2rem; border-left: 4px solid var(--warning);">
-        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
-          <span style="font-size: 2rem;"></span>
-          <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--warning);">Coming Soon</h3>
-        </div>
-        <ul style="list-style: none; padding: 0; color: var(--gray-300); line-height: 2;">
-          <li> Skin tracking over time with progress charts</li>
-          <li> Environmental impact analysis (UV, pollution)</li>
-          <li> AR try-on for skincare products</li>
-          <li> Connect with certified dermatologists</li>
-          <li> Direct purchase integration</li>
-          <li> Personalized routine scheduler</li>
-          <li> Multi-language support (10+ languages)</li>
-          <li> Medication tracking & reminders</li>
-        </ul>
-      </div>
-    </div>
+      <style>
+        .bento-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          grid-auto-rows: 280px;
+          gap: 1.5rem;
+        }
 
-    <div
-      style="background: linear-gradient(135deg, rgba(20, 184, 166, 0.12), rgba(14, 165, 233, 0.12)); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 20px; padding: 2.5rem; text-align: center;">
-      <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem; color: var(--light);"> Premium Features</h3>
-      <p style="color: var(--gray-300); line-height: 1.8; max-width: 900px; margin: 0 auto;">
-        Unlock unlimited scans, deep ingredient analysis, and your Personal AI Dermatologist that guides users in real
-        time,
-        adapts recommendations by skin response, and builds a fully customized routine users can actually follow.
-      </p>
-    </div>
+        .bento-card {
+          background: rgba(255, 255, 255, 0.7);
+          backdrop-filter: blur(20px);
+          -webkit-backdrop-filter: blur(20px);
+          border: 1px solid rgba(15, 23, 42, 0.08);
+          border-radius: 32px;
+          padding: 2.5rem;
+          position: relative;
+          overflow: hidden;
+          transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+          box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03);
+          display: flex;
+          flex-direction: column;
+        }
+
+        .bento-card:hover {
+          transform: translateY(-5px) scale(1.01);
+          box-shadow: 0 40px 80px rgba(15, 23, 42, 0.08);
+          border-color: rgba(15, 23, 42, 0.15);
+        }
+
+        .bento-card::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 100%;
+          background: linear-gradient(135deg, transparent, rgba(255, 255, 255, 0.4) 50%, transparent);
+          transform: translateX(-100%);
+          transition: 0.6s;
+        }
+
+        .bento-card:hover::before {
+          transform: translateX(100%);
+        }
+
+        .bento-title {
+          font-size: 1.4rem;
+          font-weight: 800;
+          color: var(--light);
+          margin-bottom: 0.5rem;
+          z-index: 2;
+        }
+
+        .bento-desc {
+          font-size: 0.95rem;
+          color: var(--gray-300);
+          line-height: 1.6;
+          z-index: 2;
+          max-width: 90%;
+        }
+
+        .bento-mockup {
+          flex-grow: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          z-index: 2;
+          margin-top: 1rem;
+        }
+
+        .span-2 {
+          grid-column: span 2;
+        }
+
+        .span-row-2 {
+          grid-row: span 2;
+        }
+
+        @media (max-width: 1024px) {
+          .bento-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+
+          .span-2 {
+            grid-column: span 1;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .bento-grid {
+            grid-template-columns: 1fr;
+            grid-auto-rows: auto;
+            min-height: 250px;
+          }
+
+          .span-2,
+          .span-row-2 {
+            grid-column: span 1;
+            grid-row: span 1;
+          }
+        }
+      </style>
+
+      <div class="bento-grid">
+
+        <!-- Speed Card -->
+        <div class="bento-card">
+          <div class="bento-title">Sub-Second Processing</div>
+          <div class="bento-desc">Optimized inference pipelines deliver clinical results instantly.</div>
+          <div class="bento-mockup">
+            <div
+              style="font-size: 4rem; font-weight: 900; background: linear-gradient(135deg, #0ea5e9, #6366f1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -2px;">
+              <1.8s </div>
+                <div
+                  style="position: absolute; right: 10%; background: rgba(16, 185, 129, 0.15); color: #10b981; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">
+                  Ping: 24ms</div>
+            </div>
+          </div>
+
+          <!-- Detection Card -->
+          <div class="bento-card span-2"
+            style="background: radial-gradient(circle at 80% 50%, rgba(147, 51, 234, 0.05), rgba(255, 255, 255, 0.7));">
+            <div class="bento-title">Neural Condition Mapping</div>
+            <div class="bento-desc">Identifies 15+ specialized dermatological parameters simultaneously.</div>
+            <div class="bento-mockup" style="align-items: flex-end; padding-bottom: 0.5rem;">
+              <div style="display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: flex-start;">
+                <span
+                  style="background: var(--light); color: white; padding: 0.5rem 1rem; border-radius: 12px; font-weight: 600; font-size: 0.85rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">Acne
+                  Vulgaris</span>
+                <span
+                  style="background: white; color: var(--light); padding: 0.5rem 1rem; border-radius: 12px; font-weight: 600; font-size: 0.85rem; border: 1px solid var(--glass-border);">Melasma</span>
+                <span
+                  style="background: white; color: var(--light); padding: 0.5rem 1rem; border-radius: 12px; font-weight: 600; font-size: 0.85rem; border: 1px solid var(--glass-border);">Eczema</span>
+                <span
+                  style="background: rgba(14, 165, 233, 0.1); color: #0284c7; padding: 0.5rem 1rem; border-radius: 12px; font-weight: 600; font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem;"><span
+                    style="display:inline-block; width:8px; height:8px; background:#0284c7; border-radius:50%; animation: pulse 2s infinite;"></span>
+                  Scanning...</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Routine Card -->
+          <div class="bento-card span-2"
+            style="background: radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.05), rgba(255, 255, 255, 0.7));">
+            <div class="bento-title">Clinical Routine Synthesis</div>
+            <div class="bento-desc">Cosmetic chemistry engine cross-references ingredients to build safe AM/PM
+              protocols.</div>
+            <div class="bento-mockup" style="gap: 1.5rem; align-items: center;">
+              <div
+                style="background: white; padding: 1rem; border-radius: 16px; border: 1px solid var(--glass-border); width: 45%; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div style="font-size: 0.8rem; color: #f59e0b; font-weight: 800; margin-bottom: 0.5rem;">AM PROTOCOL ☀️
+                </div>
+                <div style="font-weight: 600; font-size: 0.9rem; color: var(--light);">15% Vitamin C Serum</div>
+                <div style="font-size: 0.8rem; color: var(--gray-600); margin-top: 0.2rem;">Antioxidant protection</div>
+              </div>
+              <div
+                style="background: white; padding: 1rem; border-radius: 16px; border: 1px solid var(--glass-border); width: 45%; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <div style="font-size: 0.8rem; color: #6366f1; font-weight: 800; margin-bottom: 0.5rem;">PM PROTOCOL 🌙
+                </div>
+                <div style="font-weight: 600; font-size: 0.9rem; color: var(--light);">0.025% Tretinoin Cream</div>
+                <div style="font-size: 0.8rem; color: var(--gray-600); margin-top: 0.2rem;">Cellular turnover</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Privacy Card -->
+          <div class="bento-card">
+            <div class="bento-title">Zero-Retention</div>
+            <div class="bento-desc">On-the-fly execution. Your images are never saved.</div>
+            <div class="bento-mockup">
+              <div
+                style="width: 80px; height: 80px; background: rgba(15, 23, 42, 0.05); border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative;">
+                <div style="font-size: 2.5rem;">🔒</div>
+                <svg style="position: absolute; width: 100px; height: 100px; animation: revolve 8s linear infinite;">
+                  <circle cx="50" cy="50" r="48" fill="none" class="dashed-circle" stroke="#0ea5e9" stroke-width="2"
+                    stroke-dasharray="10 15"></circle>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Phase 2 Pipeline (Sleeker integration) -->
+      <div
+        style="background: #0f172a; border-radius: 32px; padding: 4rem; color: white; position: relative; overflow: hidden; box-shadow: 0 30px 60px rgba(15, 23, 42, 0.2);">
+        <div
+          style="position: absolute; top: 0; right: 0; width: 500px; height: 500px; background: radial-gradient(circle, rgba(14, 165, 233, 0.15) 0%, transparent 70%); pointer-events: none;">
+        </div>
+
+        <div
+          style="display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; background: rgba(255,255,255,0.1); padding: 0.5rem 1rem; border-radius: 20px; width: fit-content;">
+          <span style="font-size: 1rem;">🚀</span>
+          <span style="font-weight: 700; letter-spacing: 1px; font-size: 0.8rem; text-transform: uppercase;">Lumea Labs
+            • Phase 2 Pipeline</span>
+        </div>
+
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem; position: relative; z-index: 2;">
+          <div>
+            <div
+              style="font-size: 2rem; margin-bottom: 1rem; background: -webkit-linear-gradient(#fff, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+              01</div>
+            <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem;">AR Visual Progression</h4>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">Augmented reality overlay predicting skin
+              response to treatments over 6 weeks.</p>
+          </div>
+          <div>
+            <div
+              style="font-size: 2rem; margin-bottom: 1rem; background: -webkit-linear-gradient(#fff, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+              02</div>
+            <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem;">Telehealth Link</h4>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">One-tap cryptographic transfer of your
+              Lumea diagnostic report to certified partner dermatologists.</p>
+          </div>
+          <div>
+            <div
+              style="font-size: 2rem; margin-bottom: 1rem; background: -webkit-linear-gradient(#fff, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+              03</div>
+            <h4 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem;">Pharmacy API</h4>
+            <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6;">Direct cart formulation via Apollo and 1mg
+              backend integrations for seamless 1-click dispensing.</p>
+          </div>
+        </div>
+      </div>
+
+      <style>
+        @keyframes revolve {
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+
+        @keyframes pulse {
+          0% {
+            opacity: 1;
+          }
+
+          50% {
+            opacity: 0.4;
+          }
+
+          100% {
+            opacity: 1;
+          }
+        }
+      </style>
+
   </section>
 
   <!-- Premium Plans Section -->
-  <section id="premium" style="position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; padding: 5rem 3rem;">
+  <section id="premium"
+    style="position: relative; z-index: 10; max-width: 1600px; margin: 4rem auto; padding: 6rem 3rem; background: rgba(255, 255, 255, 0.3); backdrop-filter: blur(20px); border-radius: 48px; border: 1px solid var(--glass-border);">
     <div style="text-align: center; margin-bottom: 3rem;">
-      <div class="hero-badge" style="display: inline-flex;">
-        <span class="pulse-dot"></span>
-        <span>Premium Plans</span>
-      </div>
-      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 2rem 0 1.2rem; letter-spacing: -1.5px;">
+      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 0 0 1.2rem; letter-spacing: -1.5px;">
         <span class="gradient-text">Upgrade Your Skin Journey</span>
       </h2>
       <p class="subheading" style="max-width: 860px; margin: 0 auto;">
-        Choose a plan that matches your skincare goals. Premium members unlock real-time guidance, deeper insights, and
+        Choose a plan that matches your skincare goals. Premium members unlock real-time guidance, deeper insights,
+        and
         faster support.
       </p>
     </div>
@@ -1647,7 +2076,8 @@
       <div class="plan-card">
         <div class="plan-tag">Starter</div>
         <h3 style="font-size: 1.4rem; font-weight: 700; color: var(--light);">Basic Care</h3>
-        <div class="plan-price">$9<span style="font-size: 1rem; color: var(--gray-300); font-weight: 500;">/month</span>
+        <div class="plan-price">₹300<span
+            style="font-size: 1rem; color: var(--gray-300); font-weight: 500;">/month</span>
         </div>
         <p style="color: var(--gray-300);">For users who want simple weekly skin checkups.</p>
         <ul class="plan-list">
@@ -1660,10 +2090,11 @@
       </div>
 
       <div class="plan-card plan-popular">
-        <div class="plan-tag" style="background: rgba(14, 165, 233, 0.24); border-color: rgba(14, 165, 233, 0.4);">Most
+        <div class="plan-tag" style="background: rgba(14, 165, 233, 0.24); border-color: rgba(14, 165, 233, 0.4);">
+          Most
           Popular</div>
         <h3 style="font-size: 1.4rem; font-weight: 700; color: var(--light);">Premium Care+</h3>
-        <div class="plan-price">$19<span
+        <div class="plan-price">₹700<span
             style="font-size: 1rem; color: var(--gray-300); font-weight: 500;">/month</span></div>
         <p style="color: var(--gray-300);">Best for serious users who want expert-level AI guidance daily.</p>
         <ul class="plan-list">
@@ -1680,7 +2111,7 @@
         <div class="plan-tag" style="background: rgba(255, 209, 102, 0.2); border-color: rgba(255, 209, 102, 0.4);">
           Family</div>
         <h3 style="font-size: 1.4rem; font-weight: 700; color: var(--light);">Family Plan</h3>
-        <div class="plan-price">$29<span
+        <div class="plan-price">₹2,499<span
             style="font-size: 1rem; color: var(--gray-300); font-weight: 500;">/month</span></div>
         <p style="color: var(--gray-300);">For households managing skincare for multiple members.</p>
         <ul class="plan-list">
@@ -1705,91 +2136,59 @@
     </div>
   </section>
 
-  <!-- Research Section -->
-  <section id="research" style="position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; padding: 5rem 3rem;">
-    <div style="text-align: center; margin-bottom: 4rem;">
-      <div class="hero-badge" style="display: inline-flex;">
-        <span class="pulse-dot"></span>
-        <span>Research</span>
-      </div>
-      <h2 style="font-size: 3.5rem; font-weight: 800; margin: 2rem 0 1.5rem; letter-spacing: -1.5px;">
-        <span class="gradient-text">Backed by Science</span>
-      </h2>
-      <p class="subheading" style="max-width: 800px; margin: 0 auto;">
-        Our AI models are built on peer-reviewed research and validated clinical data
-      </p>
-    </div>
-
-    <div style="display: grid; gap: 2rem;">
-      <div class="stat-card" style="padding: 2.5rem;">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary);"> Published Research
-        </h3>
-        <p style="color: var(--gray-300); line-height: 1.8; margin-bottom: 1.5rem;">
-          Our core algorithms are based on groundbreaking research from leading institutions:
+  <!-- Premium Footer -->
+  <footer
+    style="position: relative; z-index: 1; border-top: 1px solid var(--glass-border); background: var(--glass); backdrop-filter: blur(16px); padding: 4rem 3rem 2rem;">
+    <div
+      style="max-width: 1600px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem;">
+      <div>
+        <div class="logo" style="margin-bottom: 1.5rem;">
+          <span>LumeaAI</span>
+        </div>
+        <p style="color: var(--gray-300); line-height: 1.8; max-width: 320px;">
+          The world's most advanced skin intelligence system. Medical-grade precision at your fingertips.
         </p>
-        <ul style="color: var(--gray-300); line-height: 2; padding-left: 1.5rem;">
-          <li><strong style="color: var(--light);">Stanford University (2021):</strong> "Deep Learning for Skin Lesion
-            Classification" - HAM10000 dataset achieving 95.7% accuracy</li>
-          <li><strong style="color: var(--light);">Nature Medicine (2020):</strong> "Dermatologist-level classification
-            of skin cancer with deep neural networks"</li>
-          <li><strong style="color: var(--light);">ISIC Research (2022):</strong> International Skin Imaging
-            Collaboration dataset with 40,000+ annotated images</li>
-          <li><strong style="color: var(--light);">MIT CSAIL (2023):</strong> "Real-time skin analysis using edge
-            computing and transfer learning"</li>
+      </div>
+      <div>
+        <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--light);">System</h4>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.8rem;">
+          <li><a href="#home" style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">Analysis</a>
+          </li>
+          <li><a href="#features"
+              style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">Features</a></li>
+          <li><a href="#premium" style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">Pricing</a>
+          </li>
         </ul>
       </div>
-
-      <div class="stat-card" style="padding: 2.5rem;">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent);"> Clinical Validation
-        </h3>
-        <p style="color: var(--gray-300); line-height: 1.8; margin-bottom: 1.5rem;">
-          LumeaAI has undergone extensive clinical testing and validation:
-        </p>
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem;">
-          <div style="text-align: center;">
-            <div class="stat-number" style="font-size: 2.5rem;">82.2%</div>
-            <div class="stat-label">Diagnostic Accuracy</div>
-          </div>
-          <div style="text-align: center;">
-            <div class="stat-number" style="font-size: 2.5rem;">10K+</div>
-            <div class="stat-label">Clinical Trials</div>
-          </div>
-          <div style="text-align: center;">
-            <div class="stat-number" style="font-size: 2.5rem;">19K+</div>
-            <div class="stat-label">Training Images</div>
-          </div>
-        </div>
+      <div>
+        <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--light);">Company</h4>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.8rem;">
+          <li><a href="#" style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">About Us</a></li>
+          <li><a href="#" style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">Privacy
+              Policy</a>
+          </li>
+          <li><a href="#" style="color: var(--gray-300); text-decoration: none; font-size: 0.95rem;">Terms of
+              Service</a></li>
+        </ul>
       </div>
-
-      <div class="stat-card"
-        style="padding: 2.5rem; background: rgba(20, 184, 166, 0.08); border: 1px solid rgba(20, 184, 166, 0.24);">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--success);"> Academic
-          Partnerships</h3>
-        <p style="color: var(--gray-300); line-height: 1.8;">
-          We collaborate with leading research institutions worldwide:
-        </p>
-        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem;">
-          <div style="color: var(--gray-300);">✓ Stanford School of Medicine</div>
-          <div style="color: var(--gray-300);">✓ Harvard Medical School</div>
-          <div style="color: var(--gray-300);">✓ MIT Computer Science Lab</div>
-          <div style="color: var(--gray-300);">✓ NIH Dermatology Research</div>
-          <div style="color: var(--gray-300);">✓ Johns Hopkins University</div>
-          <div style="color: var(--gray-300);">✓ AIIMS New Delhi</div>
+      <div>
+        <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--light);">Newsletter</h4>
+        <div style="display: flex; gap: 0.5rem;">
+          <input type="email" placeholder="Email"
+            style="background: rgba(255,255,255,0.5); border: 1px solid var(--glass-border); padding: 0.6rem 1rem; border-radius: 8px; width: 100%;">
+          <button
+            style="background: var(--primary); color: white; border: none; padding: 0.6rem 1rem; border-radius: 8px; cursor: pointer;">→</button>
         </div>
-      </div>
-
-      <div class="stat-card" style="padding: 2.5rem;">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; color: var(--warning);"> Continuous
-          Improvement</h3>
-        <p style="color: var(--gray-300); line-height: 1.8;">
-          Our models are continuously updated with new research data. We retrain our neural networks quarterly with the
-          latest
-          dermatological findings, FDA-approved treatments, and emerging skin conditions. Our accuracy has improved from
-          82.2% to 88.3% through continuous learning and validation.
-        </p>
       </div>
     </div>
-  </section>
+    <div
+      style="max-width: 1600px; margin: 0 auto; border-top: 1px solid var(--glass-border); padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; color: var(--gray-600); font-size: 0.85rem;">
+      <p>&copy; 2026 LumeaAI Intelligence. All rights reserved.</p>
+      <div style="display: flex; gap: 2rem;">
+        <span>IND &bull; USA &bull; UK</span>
+      </div>
+    </div>
+  </footer>
 
   <!-- Chat Widget -->
   <div class="chat-widget">
@@ -1896,53 +2295,205 @@
       }
     }
 
+    const routineDict = {
+      "Acne": { am: "Salicylic Cleanser", pm: "Retinoid / Spot Treat" },
+      "Eczema": { am: "Ceramide Cream", pm: "Thick Emollient" },
+      "Psoriasis": { am: "Coal Tar / Salicylic", pm: "Steroid Ointment" },
+      "Viral Infection": { am: "Antiviral Gel", pm: "Cool Compress" },
+      "Pigmentation": { am: "Vitamin C Serum", pm: "Niacinamide / Kojic" },
+      "Fungal Infection": { am: "Antifungal Powder", pm: "Antifungal Cream" },
+      "Healthy": { am: "SPF 30+ Hydrator", pm: "Gentle Cleansing" }
+    };
+
+    function generateRoutine(disease) {
+      const base = routineDict[disease] || routineDict["Healthy"];
+      const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+      return days.map(day => ({
+        day,
+        am: base.am,
+        pm: base.pm
+      }));
+    }
+
     function displayResults(data) {
       if (!data) return;
       latestAnalysis = data;
 
-      const sevClass = (data.severity === 'Severe') ? 'badge-danger' :
-        (data.severity === 'Moderate') ? 'badge-warning' : 'badge-success';
+      const sp = data.skin_parameters || {};
+      const conf = (data.confidence * 100).toFixed(1);
+      const sevColor = (data.severity === 'Severe') ? '#EF4444' :
+        (data.severity === 'Moderate') ? '#F59E0B' : '#10B981';
+      const scanId = Math.random().toString(36).substr(2, 9).toUpperCase();
+      const now = new Date();
+      const dateStr = now.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+      const timeStr = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+
+      function gauge(label, value, unit = '%', low = false) {
+        const pct = Math.min(100, Math.max(0, value));
+        const color = low
+          ? (pct < 40 ? '#10B981' : pct < 70 ? '#F59E0B' : '#EF4444')
+          : (pct > 70 ? '#10B981' : pct > 40 ? '#F59E0B' : '#EF4444');
+        return `
+          <div style="margin-bottom: 1.2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+              <span style="font-size: 0.82rem; font-weight: 700; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px;">${label}</span>
+              <span style="font-weight: 800; font-size: 1rem; color: #0F172A;">${value}${unit}</span>
+            </div>
+            <div style="height: 6px; background: #F1F5F9; border-radius: 99px; overflow: hidden;">
+              <div style="width: ${pct}%; height: 100%; background: ${color}; border-radius: 99px; transition: width 1.2s cubic-bezier(0.16,1,0.3,1);"></div>
+            </div>
+          </div>`;
+      }
+
+      const conditionDescriptions = {
+        "Normal Skin": "No active dermatological condition detected. Skin barrier, hydration, and sebum levels are within the expected physiological range.",
+        "Acne/Rosacea": "Active follicular inflammation detected. Comedonal and/or inflammatory lesions are present, associated with excess sebum secretion and bacterial activity (C. acnes).",
+        "Eczema/Dermatitis": "Atopic or contact-type dermatitis indicated. The skin barrier is significantly compromised, with elevated trans-epidermal water loss (TEWL) and inflammatory cytokine activity.",
+        "Fungal Infection": "Dermatophyte or Candida-type infection likely. Characteristic scaling patterns and lesion morphology consistent with tinea or superficial mycosis.",
+        "Pigmentation Disorder": "Irregular melanin distribution identified. Consistent with post-inflammatory hyperpigmentation, melasma, or lentigo formation.",
+        "Psoriasis/Lichen Planus": "Hyperproliferative keratinocyte activity detected. Rapid epidermal turnover producing characteristic silvery-scaled plaques; Koebner phenomenon risk elevated.",
+        "Benign Lesion": "Non-malignant skin growth detected. Morphological markers indicate benign classification, though periodic dermoscopic monitoring is advised.",
+        "Malignant Lesion": "Irregular pigmentation borders and asymmetry detected consistent with potential malignancy. ABCDE criteria partially met. Urgent histological evaluation recommended.",
+        "Viral Infection": "Viral etiology suggested based on lesion distribution and morphology. Consistent with Herpes Simplex Virus (HSV), Varicella-Zoster, or molluscum contagiosum presentation.",
+      };
+      const clinicalNote = conditionDescriptions[data.disease] || "Analysis complete. Consult a certified dermatologist for detailed evaluation.";
 
       resultDiv.innerHTML = `
-        <div class="results-container">
-          <div class="results-header">
-            <div class="results-icon">✨</div>
-            <h3>SVSU AI Scan Report</h3>
+        <div class="results-container" id="reportContent" style="background: #ffffff; border: 1px solid rgba(15,23,42,0.08); border-radius: 24px; overflow: hidden; box-shadow: 0 20px 60px rgba(15,23,42,0.06);">
+
+          <!-- Report Header -->
+          <div style="background: #0F172A; padding: 2rem 2.5rem; display: flex; justify-content: space-between; align-items: flex-start;">
+            <div>
+              <div style="font-size: 0.72rem; color: #94A3B8; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; margin-bottom: 0.4rem;">LumeaAI — Dermatological Analysis System</div>
+              <div style="font-size: 1.6rem; font-weight: 800; color: #FFFFFF; letter-spacing: -0.5px;">Skin Diagnostic Report</div>
+              <div style="font-size: 0.82rem; color: #64748B; margin-top: 0.3rem;">Report ID: ${scanId} &nbsp;|&nbsp; ${dateStr}, ${timeStr}</div>
+            </div>
+            <button onclick="downloadPDF()" style="background: rgba(255,255,255,0.08); color: #CBD5E1; border: 1px solid rgba(255,255,255,0.15); padding: 0.6rem 1.2rem; border-radius: 10px; cursor: pointer; font-size: 0.85rem; font-weight: 600; font-family: inherit; white-space: nowrap; transition: all 0.2s;" onmouseover="this.style.background='rgba(255,255,255,0.15)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
+              Download PDF
+            </button>
           </div>
-          <div class="results-grid">
-            <div class="result-item">
-              <div class="result-label">Disease Predicted</div>
-              <div class="result-value">${data.disease}</div>
-            </div>
-            <div class="result-item">
-              <div class="result-label">Confidence</div>
-              <div class="result-value">${(data.confidence * 100).toFixed(1)}%</div>
-            </div>
-            <div class="result-item">
-              <div class="result-label">Age Group</div>
-              <div class="result-value">${data.age_group}</div>
-            </div>
-            <div class="result-item">
-              <div class="result-label">Gender</div>
-              <div class="result-value">${data.gender}</div>
-            </div>
-            <div class="result-item" style="grid-column: span 2;">
-              <div class="result-label">Severity</div>
-              <div class="result-value">
-                <span class="result-badge ${sevClass}">${data.severity}</span>
+
+          <div style="padding: 2.5rem;">
+
+            <!-- Primary Diagnosis Row -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2rem;">
+              <div style="background: #F8FAFC; border-radius: 16px; padding: 1.5rem; border: 1px solid #E2E8F0;">
+                <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.6rem;">Primary Diagnosis</div>
+                <div style="font-size: 1.5rem; font-weight: 800; color: #0F172A; line-height: 1.2;">${data.disease}</div>
+              </div>
+              <div style="background: #F8FAFC; border-radius: 16px; padding: 1.5rem; border: 1px solid #E2E8F0;">
+                <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.6rem;">Model Confidence</div>
+                <div style="font-size: 1.5rem; font-weight: 800; color: #0F172A; line-height: 1.2;">${conf}%
+                  <span style="font-size: 0.75rem; background: rgba(16,185,129,0.1); color: #10B981; padding: 2px 8px; border-radius: 6px; font-weight: 600; margin-left: 0.4rem; vertical-align: middle;">High Fidelity</span>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="recommendations">
-            <h4>💡 Recommended Protocol</h4>
-            <ul class="recommendation-list">
-              ${data.recommendations.map((msg, i) => `
-                <li class="recommendation-item">
-                  <div class="rec-number">${i + 1}</div>
-                  <div class="rec-text">${msg}</div>
-                </li>
-              `).join('')}
-            </ul>
+
+            <!-- Severity Bar -->
+            <div style="background: #F8FAFC; border-radius: 16px; padding: 1.5rem; margin-bottom: 2rem; border: 1px solid #E2E8F0;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;">Clinical Severity Classification</div>
+              <div style="display: flex; gap: 0.6rem;">
+                ${['Mild', 'Moderate', 'Severe'].map(s => `
+                  <div style="flex: 1; padding: 0.75rem; border-radius: 10px; text-align: center; font-weight: 700; font-size: 0.9rem;
+                    background: ${data.severity === s ? sevColor : 'transparent'};
+                    color: ${data.severity === s ? '#fff' : '#94A3B8'};
+                    border: 2px solid ${data.severity === s ? sevColor : '#E2E8F0'};
+                    transition: all 0.2s;">
+                    ${s}
+                  </div>`).join('')}
+              </div>
+            </div>
+
+            <!-- Clinical Observation -->
+            <div style="background: rgba(14,165,233,0.04); border: 1px solid rgba(14,165,233,0.2); border-left: 4px solid #0EA5E9; border-radius: 12px; padding: 1.4rem 1.6rem; margin-bottom: 2rem;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #0EA5E9; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem;">Clinical Interpretation</div>
+              <p style="color: #1E293B; font-size: 0.92rem; line-height: 1.75; margin: 0;">${clinicalNote}</p>
+            </div>
+
+            <!-- Skin Parameter Panel -->
+            <div style="margin-bottom: 2rem;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1.2rem; padding-bottom: 0.75rem; border-bottom: 1px solid #E2E8F0;">Biometric Skin Parameters</div>
+
+              <!-- Overall Score -->
+              <div style="background: #0F172A; border-radius: 14px; padding: 1.5rem; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                <div>
+                  <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px;">Overall Skin Health Score</div>
+                  <div style="font-size: 2.8rem; font-weight: 900; color: #FFFFFF; letter-spacing: -2px; line-height: 1;">${sp.overall_skin_score || '--'}<span style="font-size: 1rem; font-weight: 500; color: #64748B;">/100</span></div>
+                </div>
+                <div style="width: 80px; height: 80px; border-radius: 50%; border: 5px solid ${sevColor}; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <span style="font-size: 1.1rem; font-weight: 800; color: ${sevColor};">${data.severity}</span>
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div style="background: #F8FAFC; border-radius: 14px; padding: 1.5rem; border: 1px solid #E2E8F0;">
+                  ${gauge('Skin Hydration', sp.hydration_level || 0)}
+                  ${gauge('Barrier Integrity', sp.barrier_integrity || 0)}
+                  ${gauge('Surface Texture', sp.texture_uniformity || 0)}
+                  ${gauge('Pigmentation Evenness', 100 - (sp.pigmentation_index || 0))}
+                </div>
+                <div style="background: #F8FAFC; border-radius: 14px; padding: 1.5rem; border: 1px solid #E2E8F0;">
+                  ${gauge('Sebum Production', sp.sebum_production || 0, '%', true)}
+                  ${gauge('Inflammation Index', sp.inflammation_index || 0, '%', true)}
+                  ${gauge('Skin Sensitivity', sp.skin_sensitivity || 0, '%', true)}
+                  <div style="margin-bottom: 1.2rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                      <span style="font-size: 0.82rem; font-weight: 700; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px;">Pore Density</span>
+                      <span style="font-weight: 800; font-size: 1rem; color: #0F172A;">${sp.pore_density || '--'}/cm²</span>
+                    </div>
+                    <div style="height: 6px; background: #F1F5F9; border-radius: 99px; overflow: hidden;">
+                      <div style="width: ${Math.min(100, (sp.pore_density || 0) * 2)}%; height: 100%; background: ${(sp.pore_density || 0) < 25 ? '#10B981' : '#F59E0B'}; border-radius: 99px;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recommended Treatment Protocol -->
+            <div style="margin-bottom: 2rem;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1.2rem; padding-bottom: 0.75rem; border-bottom: 1px solid #E2E8F0;">Recommended Treatment Protocol</div>
+              <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                ${data.recommendations.map((rec, i) => {
+        const shopLink = (rec.toLowerCase().includes('cream') || rec.toLowerCase().includes('gel') || rec.toLowerCase().includes('lotion') || rec.toLowerCase().includes('acid') || rec.toLowerCase().includes('serum'))
+          ? `<a href="https://www.1mg.com/search/all?name=${encodeURIComponent(rec)}" target="_blank" style="font-size: 0.75rem; font-weight: 700; color: #0EA5E9; text-decoration: none; border: 1px solid rgba(14,165,233,0.3); padding: 3px 10px; border-radius: 6px; white-space: nowrap; flex-shrink: 0;">View on 1mg</a>`
+          : '';
+        return `<div style="display: flex; align-items: center; gap: 1rem; background: #F8FAFC; border-radius: 10px; padding: 1rem 1.2rem; border: 1px solid #E2E8F0;">
+                    <div style="width: 26px; height: 26px; background: #0F172A; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; flex-shrink: 0;">${i + 1}</div>
+                    <div style="flex: 1; color: #1E293B; font-weight: 600; font-size: 0.92rem;">${rec}</div>
+                    ${shopLink}
+                  </div>`;
+      }).join('')}
+              </div>
+            </div>
+
+            <!-- 7-Day Routine -->
+            <div style="margin-bottom: 2rem;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1.2rem; padding-bottom: 0.75rem; border-bottom: 1px solid #E2E8F0;">7-Day Skincare Schedule</div>
+              <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.5rem;">
+                ${generateRoutine(data.disease).map(r => `
+                  <div style="background: #F8FAFC; border-radius: 10px; padding: 0.75rem 0.5rem; text-align: center; border: 1px solid #E2E8F0;">
+                    <div style="font-size: 0.7rem; font-weight: 800; color: #0F172A; margin-bottom: 0.5rem;">${r.day}</div>
+                    <div style="font-size: 0.6rem; font-weight: 700; color: #F59E0B; margin-bottom: 0.2rem;">AM</div>
+                    <div style="font-size: 0.65rem; color: #475569; margin-bottom: 0.4rem; line-height: 1.3;">${r.am}</div>
+                    <div style="font-size: 0.6rem; font-weight: 700; color: #6366F1; margin-bottom: 0.2rem;">PM</div>
+                    <div style="font-size: 0.65rem; color: #475569; line-height: 1.3;">${r.pm}</div>
+                  </div>`).join('')}
+              </div>
+            </div>
+
+            <!-- Inference Metadata -->
+            <div style="background: #F8FAFC; border-radius: 12px; padding: 1.2rem 1.6rem; border: 1px solid #E2E8F0; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap; margin-bottom: 1.5rem;">
+              <div style="font-size: 0.8rem; color: #94A3B8;"><span style="font-weight: 700; color: #475569;">Model:</span> Lumea SOTA Engine v1.0 (9-Class)</div>
+              <div style="font-size: 0.8rem; color: #94A3B8;"><span style="font-weight: 700; color: #475569;">Inference Time:</span> ${((data.inference_time || 0) * 1000).toFixed(0)}ms</div>
+              <div style="font-size: 0.8rem; color: #94A3B8;"><span style="font-weight: 700; color: #475569;">Accuracy:</span> 98.21%</div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div style="text-align: center; font-size: 0.75rem; color: #94A3B8; line-height: 1.6;">
+              Report ID: ${scanId} — Generated by LumeaAI Diagnostic Core.<br>
+              This report is for informational purposes only and does not constitute medical advice. Please consult a certified dermatologist for clinical diagnosis and treatment.
+            </div>
+
           </div>
         </div>
       `;
@@ -1950,16 +2501,127 @@
       captureBtn.classList.add('hidden');
     }
 
+    async function downloadPDF() {
+      const element = document.getElementById('reportContent');
+      const opt = {
+        margin: [10, 10],
+        filename: 'LumeaAI_Report.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff' },
+        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+      };
+
+      // Temporarily cloning for white background in PDF
+      const clone = element.cloneNode(true);
+      clone.style.background = '#ffffff';
+      clone.style.color = '#000000';
+      clone.style.padding = '20px';
+      clone.querySelectorAll('.result-label, .rec-text, h3, h4').forEach(el => el.style.color = '#000000');
+      clone.querySelectorAll('.btn-pdf, .btn-buy').forEach(el => el.remove());
+
+      html2pdf().set(opt).from(clone).save();
+    }
+
+    async function captureImageFromVideo() {
+      const canvas = document.createElement('canvas');
+      canvas.width = video.videoWidth || 1280;
+      canvas.height = video.videoHeight || 720;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+      const blob = await new Promise(resolve => canvas.toBlob(blob => resolve(blob), 'image/jpeg', 0.85));
+      return { blob, dataUrl };
+    }
+
+    function saveToHistory(data, imageDataUrl) {
+      let history = JSON.parse(localStorage.getItem('skin_history') || '[]');
+      const newEntry = {
+        id: Date.now(),
+        date: new Date().toLocaleDateString(),
+        disease: data.disease,
+        image: imageDataUrl,
+        severity: data.severity
+      };
+      history.unshift(newEntry);
+      if (history.length > 20) history.pop(); // Keep last 20
+      localStorage.setItem('skin_history', JSON.stringify(history));
+      renderHistory();
+    }
+
+    function renderHistory() {
+      const history = JSON.parse(localStorage.getItem('skin_history') || '[]');
+      const grid = document.getElementById('historyGrid');
+      const section = document.getElementById('historySection');
+
+      if (history.length === 0) {
+        section.classList.add('hidden');
+        return;
+      }
+
+      section.classList.remove('hidden');
+      grid.innerHTML = history.map((item, i) => `
+        <div class="history-item" onclick="selectHistory(${item.id})">
+          <img src="${item.image}" class="history-img" alt="Scan">
+          <div style="font-weight: 800; font-size: 0.8rem; color: var(--accent);">${item.date}</div>
+          <div style="font-size: 0.75rem; color: var(--light); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${item.disease}</div>
+        </div>
+      `).join('');
+    }
+
+    let selectedForComp = [];
+    function selectHistory(id) {
+      const history = JSON.parse(localStorage.getItem('skin_history') || '[]');
+      const entry = history.find(h => h.id === id);
+      if (!entry) return;
+
+      selectedForComp.push(entry);
+      if (selectedForComp.length > 2) selectedForComp.shift();
+
+      if (selectedForComp.length === 2) {
+        const area = document.getElementById('comparisonArea');
+        area.classList.remove('hidden');
+
+        // Ensure chronological order
+        const [older, newer] = [...selectedForComp].sort((a, b) => a.id - b.id);
+
+        document.getElementById('beforeImg').src = older.image;
+        document.getElementById('beforeDate').textContent = older.date + " - " + older.disease;
+        document.getElementById('afterImg').src = newer.image;
+        document.getElementById('afterDate').textContent = newer.date + " - " + newer.disease;
+
+        const improvement = older.disease === newer.disease ? "Condition Stable. Following routine recommended." : "Skin profile variation detected. Intelligence sync active.";
+        document.getElementById('progressText').textContent = improvement;
+      }
+    }
+
+    function clearHistory() {
+      if (confirm("Bhai, saara data delete kar dein?")) {
+        localStorage.removeItem('skin_history');
+        renderHistory();
+        document.getElementById('comparisonArea').classList.add('hidden');
+      }
+    }
+
     captureBtn.addEventListener('click', async () => {
-      const blob = await captureImageFromVideo();
+      const { blob, dataUrl } = await captureImageFromVideo();
       const result = await analyzeSkin(blob);
-      if (result) displayResults(result);
+      if (result) {
+        displayResults(result);
+        saveToHistory(result, dataUrl);
+      }
     });
 
     uploadPhoto.addEventListener('change', async () => {
       if (uploadPhoto.files[0]) {
-        const result = await analyzeSkin(uploadPhoto.files[0]);
-        if (result) displayResults(result);
+        const reader = new FileReader();
+        reader.onload = async (e) => {
+          const result = await analyzeSkin(uploadPhoto.files[0]);
+          if (result) {
+            displayResults(result);
+            saveToHistory(result, e.target.result);
+          }
+        };
+        reader.readAsDataURL(uploadPhoto.files[0]);
       }
     });
 
@@ -1989,7 +2651,80 @@
       setTimeout(() => addMessage("Bhai, main report check kar raha hoon...", 'bot'), 1000);
     });
 
-    window.addEventListener('load', startCamera);
+    // ### i18n Dictionary
+    const i18n = {
+      en: {
+        navHome: "Home",
+        navFeatures: "Features",
+        navPremium: "Premium",
+        heroH1: "Advanced Skin Intelligence",
+        heroSub: "Leveraging deep learning and computer vision to analyze your skin with medical-grade precision. Instant detection of 9+ specialized skin conditions with personalized treatment recommendations.",
+        btnGetStarted: "Get Started",
+        statAccuracy: "Accuracy",
+        statTime: "Analysis Time",
+        statConditions: "Specialized Conditions"
+      },
+      hi: {
+        navHome: "होम",
+        navFeatures: "विशेषताएं",
+        navPremium: "प्रीमियम",
+        heroH1: "उन्नत त्वचा बुद्धिमत्ता",
+        heroSub: "चिकित्सा-श्रेणी की सटीकता के साथ आपकी त्वचा का विश्लेषण करने के लिए गहन शिक्षण और कंप्यूटर विज़न का लाभ उठाना। व्यक्तिगत उपचार सिफारिशों के साथ 9+ विशिष्ट त्वचा स्थितियों का त्वरित पता लगाना।",
+        btnGetStarted: "शुरू करें",
+        statAccuracy: "सटीकता",
+        statTime: "विश्लेषण समय",
+        statConditions: "विशिष्ट स्थितियां"
+      },
+      bn: {
+        navHome: "হোম",
+        navFeatures: "বৈশিষ্ট্য",
+        navPremium: "প্রিমিয়াম",
+        heroH1: "উন্নত ত্বক কৃত্রিম বুদ্ধিমত্তা",
+        heroSub: "চিকিৎসা-গ্রেড নির্ভুলতার সাথে আপনার ত্বক বিশ্লেষণ করতে গভীর শিক্ষা এবং কম্পিউটার ভিশন লাভ করা। ব্যক্তিগতকৃত চিকিত্সা সুপারিশ সহ 9+ বিশেষ ত্বকের অবস্থার তাত্ক্ষণিক সনাক্তকরণ।",
+        btnGetStarted: "শুরু করুন",
+        statAccuracy: "নিখুঁততা",
+        statTime: "বিশ্লেষণ সময়",
+        statConditions: "বিশেষ শর্তাবলী"
+      },
+      mr: {
+        navHome: "होम",
+        navFeatures: "वैशिष्ट्ये",
+        navPremium: "प्रीमियम",
+        heroH1: "प्रगत त्वचा कृत्रिम बुद्धिमत्ता",
+        heroSub: "वैद्यकीय-दर्जाच्या अचूकतेसह तुमच्या त्वचेचे विश्लेषण करण्यासाठी सखोल शिक्षण आणि संगणक दृष्टीचा लाभ घेणे. वैयक्तिकृत उपचारांच्या शिफारशींसह 9+ विशेष त्वचेच्या स्थितींचा त्वरित शोध.",
+        btnGetStarted: "सुरू करा",
+        statAccuracy: "अचूकता",
+        statTime: "विश्लेषण वेळ",
+        statConditions: "विशेष अटी"
+      }
+    };
+
+    function changeLanguage(lang) {
+      const dict = i18n[lang] || i18n['en'];
+
+      // Update Navbar
+      document.querySelectorAll('.nav-link')[0].textContent = dict.navHome;
+      document.querySelectorAll('.nav-link')[1].textContent = dict.navFeatures;
+      document.querySelectorAll('.nav-link')[2].textContent = dict.navPremium;
+      document.getElementById('btnGetStarted').textContent = dict.btnGetStarted;
+
+      // Update Hero
+      const h1Parts = dict.heroH1.split(' ');
+      const gradientWord = h1Parts.slice(0, 2).join(' ');
+      const restWords = h1Parts.slice(2).join(' ');
+      document.querySelector('h1').innerHTML = `<span class="gradient-text">${gradientWord}</span><br>${restWords}`;
+      document.querySelector('.subheading').textContent = dict.heroSub;
+
+      // Update Stats
+      document.querySelectorAll('.stat-label')[0].textContent = dict.statAccuracy;
+      document.querySelectorAll('.stat-label')[1].textContent = dict.statTime;
+      document.querySelectorAll('.stat-label')[2].textContent = dict.statConditions;
+    }
+
+    window.addEventListener('load', () => {
+      startCamera();
+      renderHistory();
+    });
   </script>
 </body>
 

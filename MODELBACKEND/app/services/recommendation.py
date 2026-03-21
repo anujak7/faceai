@@ -1,18 +1,24 @@
 def get_recommendations(disease: str, severity: str, age: str, gender: str):
     recommendations = []
     
-    if disease == "Acne":
-        recommendations = ["Salicylic Acid Cleanser", "Benzoyl Peroxide Gel", "Non-comedogenic Moisturizer"]
-    elif disease == "Hyperpigmentation":
-        recommendations = ["Vitamin C Serum", "Niacinamide 10%", "Alpha Arbutin"]
+    if disease == "Acne/Rosacea":
+        recommendations = ["Benzoyl Peroxide / Azelaic Acid", "Gentle Cleanser", "Non-comedogenic Moisturizer"]
+    elif disease == "Benign Lesion":
+        recommendations = ["Monitor for changes", "Routine Dermatologist checkup", "Annual Skin Exam"]
     elif disease == "Eczema/Dermatitis":
         recommendations = ["Ceramide Moisturizer", "Colloidal Oatmeal Cream", "Fragrance-free Cleanser"]
-    elif disease == "Rosacea":
-        recommendations = ["Azelaic Acid", "Gentle Soothing Serum", "Green Tinted Primer"]
     elif disease == "Fungal Infection":
-        recommendations = ["Ketoconazole Cream", "Antifungal Wash", "Keep area dry"]
+        recommendations = ["Ketoconazole / Clotrimazole Cream", "Keep area dry", "Antifungal Wash"]
+    elif disease == "Malignant Lesion":
+        recommendations = ["URGENT: Dermatologist Consultation", "Biopsy suggested", "Avoid sun exposure"]
     elif disease == "Normal Skin":
         recommendations = ["Hydrating Cleanser", "Daily Moisturizer", "Broad Spectrum SPF 50"]
+    elif disease == "Pigmentation Disorder":
+        recommendations = ["Vitamin C Serum", "Niacinamide 10%", "Alpha Arbutin"]
+    elif disease == "Psoriasis/Lichen Planus":
+        recommendations = ["Salicylic Acid solution", "Coal Tar shampoo/cream", "Hydrating Ointment"]
+    elif disease == "Viral Infection":
+        recommendations = ["Antiviral topical cream", "Avoid touching/spreading", "Medical Consultation"]
     else:
         recommendations = ["Gentle Cleansing", "Daily Sunscreen", "Dermatologist Consultation"]
         
